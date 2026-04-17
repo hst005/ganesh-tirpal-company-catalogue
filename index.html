@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Ganesh Tirpal Co. - Premium HDPE, PVC, Canvas Tarpaulin and industrial fabric solutions in Kanpur."
+  />
+  <title>GANESH TIRPAL CO. | Product Catalogue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-alt: #0f1f36;
+      --text: #15233b;
+      --muted: #566176;
+      --primary: #1c6ad6;
+      --primary-dark: #0f4ea7;
+      --accent: #ff9d00;
+      --success: #19a067;
+      --border: #dbe2ec;
+      --shadow: 0 16px 40px rgba(10, 25, 47, 0.12);
+      --radius: 18px;
+      --radius-sm: 12px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(180deg, #eef3fa 0%, var(--bg) 35%, #f9fbff 100%);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .container {
+      width: min(1100px, 92vw);
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 64px 0 38px;
+    }
+
+    .hero-card {
+      background:
+        radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.2), transparent 35%),
+        radial-gradient(circle at 90% 90%, rgba(255, 255, 255, 0.15), transparent 45%),
+        linear-gradient(135deg, #0e2a4b, #17457b 58%, #2b6ebe);
+      border-radius: calc(var(--radius) + 4px);
+      color: #f7fbff;
+      padding: 46px clamp(22px, 4vw, 46px);
+      box-shadow: var(--shadow);
+      display: grid;
+      gap: 24px;
+    }
+
+    .top-badge {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      width: fit-content;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      letter-spacing: 0.02em;
+      font-weight: 500;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      max-width: 760px;
+    }
+
+    .hero-subtitle {
+      max-width: 760px;
+      color: rgba(247, 251, 255, 0.88);
+      font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      border-radius: 10px;
+      padding: 11px 18px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: transform 0.2s ease, background 0.2s ease;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: #ffffff;
+      color: #163a67;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      background: #f0f6ff;
+    }
+
+    .btn-outline {
+      color: #f7fbff;
+      border-color: rgba(255, 255, 255, 0.52);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      transform: translateY(-1px);
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .contact-grid {
+      margin-top: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .contact-item {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+    }
+
+    .contact-item p:first-child {
+      font-size: 0.76rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.75);
+      margin-bottom: 7px;
+    }
+
+    .contact-item p:last-child,
+    .contact-item a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    main {
+      padding: 30px 0 74px;
+    }
+
+    .section-title {
+      font-size: clamp(1.45rem, 2.8vw, 2rem);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      margin-bottom: 24px;
+      max-width: 760px;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin: 12px 0 26px;
+    }
+
+    .highlight-item {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: 0 6px 16px rgba(15, 31, 54, 0.06);
+    }
+
+    .highlight-item p:first-child {
+      font-size: 0.74rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #6a748a;
+      margin-bottom: 6px;
+    }
+
+    .highlight-item p:last-child {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: #1e2a3f;
+    }
+
+    .product-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(15, 31, 54, 0.08);
+      padding: 20px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .product-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .product-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+      background: #eaf2ff;
+      border: 1px solid #cfe0ff;
+      border-radius: 999px;
+      padding: 6px 11px;
+    }
+
+    .feature-list {
+      list-style: none;
+      display: grid;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .feature-list li {
+      color: #2f3b52;
+      font-size: 0.9rem;
+      position: relative;
+      padding-left: 18px;
+    }
+
+    .feature-list li::before {
+      content: "•";
+      position: absolute;
+      left: 5px;
+      top: 0;
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .customization {
+      margin-top: 24px;
+      background: linear-gradient(115deg, #fff9ef, #ffefcc);
+      border: 1px solid #ffd689;
+      border-radius: var(--radius);
+      padding: clamp(18px, 3vw, 26px);
+      display: grid;
+      gap: 12px;
+    }
+
+    .customization h3 {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #6f4400;
+    }
+
+    .customization ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+
+    .customization li {
+      padding-left: 22px;
+      position: relative;
+      color: #553500;
+      font-size: 0.93rem;
+    }
+
+    .customization li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #8f5b00;
+      font-weight: 700;
+    }
+
+    .availability-note {
+      margin-top: 16px;
+      color: #617089;
+      font-size: 0.82rem;
+    }
+
+    .footer-cta {
+      margin-top: 30px;
+      background: var(--surface-alt);
+      color: #f7fbff;
+      border-radius: var(--radius);
+      padding: clamp(20px, 4vw, 30px);
+      display: grid;
+      gap: 12px;
+    }
+
+    .footer-cta p {
+      color: rgba(247, 251, 255, 0.85);
+      max-width: 780px;
+    }
+
+    .footer-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-note {
+      margin-top: 28px;
+      text-align: center;
+      color: #60708b;
+      font-size: 0.84rem;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding-top: 42px;
+      }
+
+      .hero-card {
+        padding: 26px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <p class="top-badge">Trusted Tarpaulin & Fabric Supplier - Kanpur</p>
+        <h1>GANESH TIRPAL CO. - Product Catalogue</h1>
+        <p class="hero-subtitle">
+          High-quality tarpaulin and industrial fabric solutions for transport, agriculture, tents, and heavy-duty covering needs.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:+919696696741">Call Now</a>
+          <a class="btn btn-outline" href="mailto:aaagarwal007@gmail.com">Get Quote by Email</a>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <p>Address</p>
+            <p>59/1 C, Birhana Road, Kanpur</p>
+          </div>
+          <div class="contact-item">
+            <p>Phone</p>
+            <a href="tel:+919696696741">+91 96966 96741</a>
+          </div>
+          <div class="contact-item">
+            <p>Email</p>
+            <a href="mailto:aaagarwal007@gmail.com">aaagarwal007@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <p>GSTIN</p>
+            <p>09BUYPA4345K1Z2</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <h2 class="section-title">Our Product Range</h2>
+      <p class="section-subtitle">
+        Premium material options with multiple GSM variants for different strength, weather, and usage requirements.
+      </p>
+
+      <div class="highlights-grid">
+        <article class="highlight-item">
+          <p>Established</p>
+          <p>Since 1961*</p>
+        </article>
+        <article class="highlight-item">
+          <p>Business Type</p>
+          <p>Wholesale Trader</p>
+        </article>
+        <article class="highlight-item">
+          <p>Core Focus</p>
+          <p>Tarpaulin & Canvas Supply</p>
+        </article>
+        <article class="highlight-item">
+          <p>Service Area</p>
+          <p>Kanpur & Nearby Regions</p>
+        </article>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card">
+          <h3>🟦 HDPE Tarpaulin</h3>
+          <p>High-strength, waterproof, UV-resistant tarpaulin ideal for industrial, agricultural, and transport use.</p>
+          <div class="pill-list">
+            <span class="pill">100 GSM</span>
+            <span class="pill">120 GSM</span>
+            <span class="pill">170 GSM</span>
+            <span class="pill">200 GSM</span>
+          </div>
+          <ul class="feature-list">
+            <li>Lightweight and durable</li>
+            <li>Water and tear resistant</li>
+            <li>Long life in outdoor conditions</li>
+          </ul>
+        </article>
+
+        <article class="product-card">
+          <h3>🟧 PVC Tarpaulin</h3>
+          <p>Heavy-duty premium quality tarpaulin suitable for trucks, tents, and industrial covers.</p>
+          <div class="pill-list">
+            <span class="pill">450 GSM</span>
+            <span class="pill">550 GSM</span>
+          </div>
+          <ul class="feature-list">
+            <li>Extra strong and flexible</li>
+            <li>100% waterproof</li>
+            <li>Fire retardant option available</li>
+          </ul>
+        </article>
+
+        <article class="product-card">
+          <h3>🟫 Canvas / Tirpal</h3>
+          <p>Traditional heavy fabric used for tents, covers, and industrial applications.</p>
+          <div class="pill-list">
+            <span class="pill">500 GSM</span>
+            <span class="pill">550 GSM</span>
+            <span class="pill">600 GSM</span>
+            <span class="pill">725 GSM</span>
+          </div>
+          <ul class="feature-list">
+            <li>Strong and breathable fabric</li>
+            <li>Suitable for heavy-duty usage</li>
+            <li>Long-lasting material</li>
+          </ul>
+        </article>
+
+        <article class="product-card">
+          <h3>🟨 HDPE Roll (12 ft Width)</h3>
+          <p>Premium quality rolls designed for multi-purpose manufacturing and covering work.</p>
+          <div class="pill-list">
+            <span class="pill">Yellow</span>
+            <span class="pill">Black</span>
+            <span class="pill">White</span>
+          </div>
+          <ul class="feature-list">
+            <li>Uniform thickness</li>
+            <li>Easy to cut and customize</li>
+            <li>Ideal for manufacturing and covering</li>
+          </ul>
+        </article>
+
+        <article class="product-card">
+          <h3>⚫ Grey Canvas Fabric</h3>
+          <p>Durable canvas fabric for industrial and general-purpose use.</p>
+          <ul class="feature-list">
+            <li>High tensile strength</li>
+            <li>Long life</li>
+            <li>Suitable for covers and stitching</li>
+          </ul>
+        </article>
+
+        <article class="product-card">
+          <h3>🪖 Army Tent / Tent Fabric</h3>
+          <p>Heavy-duty fabric used for army tents and outdoor shelter solutions.</p>
+          <ul class="feature-list">
+            <li>Weather resistant</li>
+            <li>High durability</li>
+            <li>Suitable for extreme conditions</li>
+          </ul>
+        </article>
+      </div>
+
+      <aside class="customization">
+        <h3>📦 Customization Available</h3>
+        <ul>
+          <li>All sizes available as per customer requirement</li>
+          <li>Eyelets, stitching, and folding options available</li>
+          <li>Bulk and repeat orders accepted</li>
+        </ul>
+      </aside>
+
+      <aside class="customization">
+        <h3>➕ Also Available on Request</h3>
+        <ul>
+          <li>Canvas truck tarpaulin variants</li>
+          <li>Additional canvas fabric qualities</li>
+          <li>Shade net and related covering materials</li>
+        </ul>
+        <p class="availability-note">
+          *These details are based on public business listings and can be adjusted after your confirmation.
+        </p>
+      </aside>
+
+      <section class="footer-cta">
+        <h3>Need a custom quotation?</h3>
+        <p>
+          Share your size, material, quantity, and usage requirement to get the right product recommendation with competitive pricing.
+        </p>
+        <div class="footer-actions">
+          <a class="btn btn-primary" href="tel:+919696696741">Talk to Sales</a>
+          <a class="btn btn-outline" href="mailto:aaagarwal007@gmail.com">Email Requirement</a>
+        </div>
+      </section>
+
+      <p class="footer-note">© <span id="year"></span> Ganesh Tirpal Co. All rights reserved.</p>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
